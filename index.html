@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Simple Quiz App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<header>
+<div>
+<h1>Quiz App — Frontend Practice</h1>
+<div class="meta">Sawal: <span id="qCount">0</span> • Time per question: <span id="timePerQ">15</span>s</div>
+</div>
+<div>
+<button id="restart" class="btn ghost">Restart</button>
+</div>
+</header>
+
+
+<div class="card">
+<div id="quizView">
+<div class="question" id="question">Loading...</div>
+<div class="options" id="options"></div>
+
+
+<div class="controls">
+<div class="left">
+<div class="progress" title="progress"><i id="progressBar"></i></div>
+<div class="small" id="progressText">0 / 0</div>
+</div>
+<div class="right">
+<div class="small">Time left: <strong id="timer">0</strong>s</div>
+<button id="nextBtn" class="btn" disabled>Next</button>
+</div>
+</div>
+</div>
+
+
+<div id="scoreView" class="score-panel">
+<div class="result" id="resultText">You scored 0 / 0</div>
+<div class="small" id="detailText">Good job!</div>
+<div style="display:flex;gap:10px;margin-top:8px">
+<button id="tryAgain" class="btn">Try Again</button>
+<button id="viewAnswers" class="btn ghost">View Answers</button>
+</div>
+</div>
+
+
+</div>
+
+
+<footer>
+<div class="small">Made with ❤️ — Simple JS Quiz</div>
+<div class="small">Tip: Press Restart to start from beginning</div>
+</footer>
+</div>
+
+
+<script src="main.js" defer></script>
+</body>
+</html>
